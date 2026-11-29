@@ -1,0 +1,43 @@
+@import "tailwindcss" source(none);
+
+/* Files Tailwind scans for class names */
+@source "../../index.html";
+@source "../../pages";
+@source "../js/main.js";
+
+/* Preline UI */
+@import "../../node_modules/preline/variants.css";
+@source "../../node_modules/preline/dist/preline.js";
+
+/* ---------------------------------------------------------------
+   THEME: 60 / 30 / 10 colour rule
+   60%  base     deep navy      page backgrounds
+   30%  surface  indigo slate   cards, header, alternate sections
+   10%  accent   amber          buttons, links, highlights only
+   Change these values to re-colour the whole site.
+   --------------------------------------------------------------- */
+@theme {
+  --color-ink: #0b1020;
+  --color-surface: #18213d;
+  --color-surface-light: #263256;
+  --color-accent: #ffb224;
+  --color-accent-dark: #f09a00;
+
+  /* Neutral text colours */
+  --color-heading: #f7f8fc;
+  --color-body: #aab3cf;
+
+  /* Corner radius (rounded-full is not affected) */
+  --radius-md: 0.25rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.375rem;
+  --radius-2xl: 0.5rem;
+  --radius-3xl: 0.5rem;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { color-scheme: dark; scroll-behavior: smooth; }
+  button:not(:disabled), [role="button"]:not(:disabled), summary { cursor: pointer; }
+}

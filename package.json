@@ -1,0 +1,20 @@
+{
+  "name": "learnova-education-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Education / LMS HTML template built with Tailwind CSS v4 and Preline UI",
+  "scripts": {
+    "postinstall": "node scripts/copy-vendor.js && npm run build",
+    "dev": "node scripts/copy-vendor.js && node scripts/dev.js",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --minify",
+    "watch": "tailwindcss -i ./assets/css/input.css -o ./assets/css/style.css --watch"
+  },
+  "dependencies": {
+    "preline": "~3.2.3",
+    "swiper": "^11.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

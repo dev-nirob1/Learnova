@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data Analytics: From Zero to Job Ready | Learnova</title>
+    <meta name="description" content="Clean data, find patterns and present findings people can act on.">
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/vendor/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+  </head>
+  <body class="bg-ink font-sans text-body antialiased">
+    <header class="sticky top-0 z-40 border-b border-white/5 bg-surface/95 backdrop-blur">
+      <nav class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 py-3" aria-label="Main">
+        <a href="../index.html" class="flex items-center gap-2 text-xl font-extrabold text-heading"><span class="grid size-10 place-items-center rounded-xl bg-accent text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>Learnova</a>
+        <div class="hidden items-center gap-7 lg:flex">
+          <a class="py-2 text-sm font-semibold text-heading hover:text-accent" href="../index.html">Home</a><a class="py-2 text-sm font-semibold text-accent hover:text-accent" href="courses.html">All Courses</a><a class="py-2 text-sm font-semibold text-heading hover:text-accent" href="instructors.html">Instructors</a><a class="py-2 text-sm font-semibold text-heading hover:text-accent" href="about.html">About</a><a class="py-2 text-sm font-semibold text-heading hover:text-accent" href="blog.html">Blog</a><a class="py-2 text-sm font-semibold text-heading hover:text-accent" href="contact.html">Contact</a> </div>
+        <div class="flex items-center gap-2">
+          <a href="cart.html" class="relative grid size-10 place-items-center rounded-lg text-heading hover:text-accent" aria-label="Cart"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg><span data-cart-count class="absolute -end-0.5 -top-0.5 hidden min-w-5 rounded-full bg-accent px-1 text-center text-xs font-bold text-ink">0</span></a> <a href="dashboard.html" class="grid size-10 place-items-center rounded-lg text-heading hover:text-accent" aria-label="Student dashboard" title="Student dashboard"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a> <a href="login.html" class="hidden px-3 text-sm font-semibold text-heading hover:text-accent sm:block">Log in</a><a href="register.html" class="hidden sm:inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-bold text-ink transition hover:bg-accent-dark focus:outline-hidden focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-ink">Sign up</a> <button type="button" class="grid size-10 place-items-center rounded-lg border border-white/10 text-heading lg:hidden" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-hs-overlay="#mobile-menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button> </div>
+      </nav>
+    </header>
+    <div id="mobile-menu" class="hs-overlay fixed inset-y-0 end-0 z-80 hidden w-80 max-w-full translate-x-full transform overflow-y-auto bg-surface p-5 transition-all duration-300 [--auto-close:lg] hs-overlay-open:translate-x-0 lg:hidden" role="dialog" tabindex="-1" aria-label="Menu">
+      <div class="flex items-center justify-between">
+        <a href="../index.html" class="flex items-center gap-2 text-xl font-extrabold text-heading"><span class="grid size-10 place-items-center rounded-xl bg-accent text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>Learnova</a><button type="button" class="rounded-lg p-2 text-heading hover:text-accent" aria-label="Close menu" data-hs-overlay="#mobile-menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+      <nav class="mt-6 flex flex-col" aria-label="Mobile">
+        <a class="py-3 text-sm font-semibold text-heading hover:text-accent" href="../index.html">Home</a><a class="py-3 text-sm font-semibold text-accent hover:text-accent" href="courses.html">All Courses</a><a class="py-3 text-sm font-semibold text-heading hover:text-accent" href="instructors.html">Instructors</a><a class="py-3 text-sm font-semibold text-heading hover:text-accent" href="about.html">About</a><a class="py-3 text-sm font-semibold text-heading hover:text-accent" href="blog.html">Blog</a><a class="py-3 text-sm font-semibold text-heading hover:text-accent" href="contact.html">Contact</a></nav>
+      <div class="mt-6 grid gap-3">
+        <a href="login.html" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-6 py-3 text-sm font-bold text-heading transition hover:border-accent hover:text-accent focus:outline-hidden focus:ring-2 focus:ring-accent">Log in</a><a href="register.html" class="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-bold text-ink transition hover:bg-accent-dark focus:outline-hidden focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-ink">Sign up</a></div>
+    </div>
+    <main>
+      <section class="border-b border-white/5 bg-surface/50 py-12 lg:py-16">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+          <h1 class="text-3xl font-extrabold text-heading sm:text-5xl">Data Analytics: From Zero to Job Ready</h1>
+          <nav class="mt-4 text-sm" aria-label="Breadcrumb">
+            <a class="hover:text-accent" href="../index.html">Home</a> <span class="mx-2">/</span> <a class="hover:text-accent" href="courses.html">Courses</a> <span class="mx-2">/</span> <a class="hover:text-accent" href="courses.html?category=data">Data Science</a></nav>
+        </div>
+      </section>
+      <section class="py-16 lg:py-24">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-start gap-10 lg:grid-cols-3">
+            <div class="min-w-0 lg:col-span-2">
+              <div class="flex gap-2 overflow-x-auto p-1 " role="tablist" aria-label="Content tabs">
+                <button type="button" class="active shrink-0 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-heading hs-tab-active:border-accent hs-tab-active:bg-accent hs-tab-active:text-ink" id="cd-t0" aria-selected="true" data-hs-tab="#cd-p0" aria-controls="cd-p0" role="tab">Overview</button><button type="button" class="shrink-0 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-heading hs-tab-active:border-accent hs-tab-active:bg-accent hs-tab-active:text-ink" id="cd-t1" aria-selected="false" data-hs-tab="#cd-p1" aria-controls="cd-p1" role="tab">Curriculum</button><button type="button" class="shrink-0 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-heading hs-tab-active:border-accent hs-tab-active:bg-accent hs-tab-active:text-ink" id="cd-t2" aria-selected="false" data-hs-tab="#cd-p2" aria-controls="cd-p2" role="tab">Instructor</button><button type="button" class="shrink-0 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-heading hs-tab-active:border-accent hs-tab-active:bg-accent hs-tab-active:text-ink" id="cd-t3" aria-selected="false" data-hs-tab="#cd-p3" aria-controls="cd-p3" role="tab">Reviews</button><button type="button" class="shrink-0 rounded-xl border border-white/10 px-5 py-2.5 text-sm font-bold text-heading hs-tab-active:border-accent hs-tab-active:bg-accent hs-tab-active:text-ink" id="cd-t4" aria-selected="false" data-hs-tab="#cd-p4" aria-controls="cd-p4" role="tab">FAQ</button></div>
+              <div class="mt-8">
+                <div id="cd-p0" class="" role="tabpanel" aria-labelledby="cd-t0">
+                  <h2 class="text-2xl font-bold text-heading">About this course</h2>
+                  <p class="mt-4 leading-8">Clean data, find patterns and present findings people can act on. Each module combines short lessons, practice tasks and a final project.</p>
+                  <h3 class="mt-8 text-xl font-bold text-heading">What you will learn</h3>
+                  <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Asking good questions</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Types of data</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>SQL queries</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Cleaning data</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Statistics</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Visualisation</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Telling the story</p>
+                    <p class="flex gap-3">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg>Final project</p>
+                  </div>
+                </div>
+                <div id="cd-p1" class="hidden" role="tabpanel" aria-labelledby="cd-t1">
+                  <div class="hs-accordion-group space-y-3">
+                    <div class="hs-accordion active rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cur-0">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="true" aria-controls="cur-c0">Module 1: Foundations<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cur-c0" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cur-0">
+                        <div class="px-5 pb-5 text-sm leading-7">
+                          <ul class="divide-y divide-white/5">
+                            <li>
+                              <a href="lesson-data-analytics.html" class="flex justify-between gap-3 py-3 hover:text-accent"><span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Welcome and setup</span><span class="shrink-0">Preview</span></a></li>
+                            <li>
+                              <a href="lesson-data-analytics.html" class="flex justify-between gap-3 py-3 hover:text-accent"><span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>Asking good questions</span><span class="shrink-0">Preview</span></a></li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Types of data</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cur-1">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cur-c1">Module 2: Preparation<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cur-c1" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cur-1">
+                        <div class="px-5 pb-5 text-sm leading-7">
+                          <ul class="divide-y divide-white/5">
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Spreadsheets</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>SQL queries</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Cleaning data</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cur-2">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cur-c2">Module 3: Analysis<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cur-c2" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cur-2">
+                        <div class="px-5 pb-5 text-sm leading-7">
+                          <ul class="divide-y divide-white/5">
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Python basics</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Statistics</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Visualisation</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cur-3">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cur-c3">Module 4: Delivery<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cur-c3" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cur-3">
+                        <div class="px-5 pb-5 text-sm leading-7">
+                          <ul class="divide-y divide-white/5">
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Dashboards</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Telling the story</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                            <li>
+                              <div class="flex justify-between gap-3 py-3">
+                                <span class="flex items-center gap-3"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Final project</span><span class="shrink-0">Locked</span></div>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div id="cd-p2" class="hidden" role="tabpanel" aria-labelledby="cd-t2">
+                  <div class="rounded-2xl border border-white/5 bg-surface flex flex-col gap-6 p-6 sm:flex-row">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=240&amp;h=240&amp;q=80" alt="Sara Ahmed" class="size-28 rounded-2xl bg-surface-light object-cover">
+                    <div>
+                      <h2 class="text-xl font-bold text-heading">Sara Ahmed</h2>
+                      <p class="text-sm text-accent">Data Scientist</p>
+                      <p class="mt-3 text-sm leading-7">Sara helps learners turn raw data into clear answers using practical examples.</p>
+                      <a class="mt-3 inline-block font-semibold text-accent hover:underline" href="instructor-sara.html">View profile</a></div>
+                  </div>
+                </div>
+                <div id="cd-p3" class="hidden" role="tabpanel" aria-labelledby="cd-t3">
+                  <div class="rounded-2xl border border-white/5 bg-surface p-6">
+                    <p class="flex items-center gap-2 text-4xl font-extrabold text-heading">
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-8 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.7</p>
+                    <p class="mt-2 text-sm">Sample rating</p>
+                  </div>
+                  <form data-demo class="mt-6 space-y-4">
+                    <div>
+                      <label for="review" class="mb-2 block text-sm font-semibold text-heading">Write a review</label><textarea id="review" placeholder="What did you like about this course?" required rows="4" class="block w-full rounded-xl border border-white/10 bg-ink px-4 py-3 text-sm text-heading placeholder:text-body/60 focus:border-accent focus:outline-hidden focus:ring-1 focus:ring-accent"></textarea></div>
+                    <button class="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-bold text-ink transition hover:bg-accent-dark focus:outline-hidden focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-ink">Submit review</button>
+                    <p data-form-note class="hidden text-sm text-accent" role="status">Thanks for your review! (Demo form: nothing was sent.)</p>
+                  </form>
+                </div>
+                <div id="cd-p4" class="hidden" role="tabpanel" aria-labelledby="cd-t4">
+                  <div class="hs-accordion-group space-y-3">
+                    <div class="hs-accordion active rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cdfaq-0">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="true" aria-controls="cdfaq-c0">How do I access a course?<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cdfaq-c0" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cdfaq-0">
+                        <div class="px-5 pb-5 text-sm leading-7">Create an account, enroll, and the course appears in your dashboard.</div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cdfaq-1">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cdfaq-c1">Can I learn at my own pace?<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cdfaq-c1" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cdfaq-1">
+                        <div class="px-5 pb-5 text-sm leading-7">Yes. Lessons are recorded, so you can pause and return whenever you like.</div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cdfaq-2">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cdfaq-c2">Do I get a certificate?<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cdfaq-c2" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cdfaq-2">
+                        <div class="px-5 pb-5 text-sm leading-7">A certificate of completion is issued when you finish every lesson and the final project.</div>
+                      </div>
+                    </div>
+                    <div class="hs-accordion rounded-2xl border border-white/5 bg-surface hs-accordion-active:border-accent/50" id="cdfaq-3">
+                      <button type="button" class="hs-accordion-toggle flex w-full items-center justify-between gap-4 p-5 text-start font-bold text-heading hs-accordion-active:text-accent" aria-expanded="false" aria-controls="cdfaq-c3">What is your refund policy?<svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 transition hs-accordion-active:rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+                      <div id="cdfaq-c3" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="cdfaq-3">
+                        <div class="px-5 pb-5 text-sm leading-7">You can request a refund within 14 days of purchase.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <aside class="rounded-2xl border border-white/5 bg-surface overflow-hidden lg:sticky lg:top-24">
+              <button type="button" data-hs-overlay="#video-modal" aria-haspopup="dialog" aria-expanded="false" aria-controls="video-modal" class="group relative block w-full overflow-hidden rounded-2xl bg-surface-light"><img src="https://images.unsplash.com/photo-1758691736490-03d39c292d7a?auto=format&amp;fit=crop&amp;w=1280&amp;h=720&amp;q=80" alt="Play course preview" class="aspect-video w-full object-cover transition group-hover:scale-105"><span class="absolute inset-0 m-auto grid size-16 place-items-center rounded-full bg-accent text-ink shadow-2xl"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-7 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg></span></button>
+              <div class="p-6">
+                <p>
+                  <span><span class="text-xl font-extrabold text-accent">$59</span> <s class="ms-1 text-sm">$99</s></span></p>
+                <a href="cart.html?add=data-analytics" class="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-bold text-ink transition hover:bg-accent-dark focus:outline-hidden focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>Add to cart</a><a href="checkout.html?add=data-analytics" class="mt-3 w-full inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-6 py-3 text-sm font-bold text-heading transition hover:border-accent hover:text-accent focus:outline-hidden focus:ring-2 focus:ring-accent">Buy now</a>
+                <dl class="mt-6 divide-y divide-white/5 text-sm">
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>Lessons</dt>
+                    <dd class="font-bold capitalize text-heading">12</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>Duration</dt>
+                    <dd class="font-bold capitalize text-heading">40 hours</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>Level</dt>
+                    <dd class="font-bold capitalize text-heading">beginner</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Students</dt>
+                    <dd class="font-bold capitalize text-heading">1,875</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>Language</dt>
+                    <dd class="font-bold capitalize text-heading">English</dd>
+                  </div>
+                  <div class="flex justify-between gap-3 py-3">
+                    <dt class="flex items-center gap-2">
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>Certificate</dt>
+                    <dd class="font-bold capitalize text-heading">Yes</dd>
+                  </div>
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section class="bg-surface/50 py-16 lg:py-24">
+        <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto text-center mb-10 max-w-2xl">
+            <p class="text-sm font-bold uppercase tracking-widest text-accent">Keep going</p>
+            <h2 class="mt-3 text-3xl font-extrabold text-heading sm:text-4xl">Related courses</h2>
+          </div>
+          <div data-slider="cards" class="min-w-0 [--swiper-pagination-bullet-inactive-color:var(--color-body)] [--swiper-pagination-color:var(--color-accent)]">
+            <div class="swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="Machine Learning Foundations" data-category="data" data-level="intermediate" data-cost="79" data-rating="4.8" data-students="1310" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-machine-learning.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1758691736407-02406d18df6c?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="Machine Learning Foundations" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=data" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Data Science</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.8</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-machine-learning.html">Machine Learning Foundations</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>44h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>intermediate</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-sara.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">Sara Ahmed</span></a><span><span class="text-xl font-extrabold text-accent">$79</span> <s class="ms-1 text-sm">$129</s></span></div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="SQL for Data Analysis" data-category="data" data-level="beginner" data-cost="25" data-rating="4.7" data-students="2040" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-sql-analysis.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1758873269013-d914addd5d3b?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="SQL for Data Analysis" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=data" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Data Science</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.7</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-sql-analysis.html">SQL for Data Analysis</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>12h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>beginner</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-sara.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">Sara Ahmed</span></a><span><span class="text-xl font-extrabold text-accent">$25</span> <s class="ms-1 text-sm">$49</s></span></div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="Complete Web Development Bootcamp" data-category="development" data-level="beginner" data-cost="49" data-rating="4.9" data-students="3240" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-web-development.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="Complete Web Development Bootcamp" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=development" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Development</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.9</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-web-development.html">Complete Web Development Bootcamp</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>32h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>beginner</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-arif.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">Arif Rahman</span></a><span><span class="text-xl font-extrabold text-accent">$49</span> <s class="ms-1 text-sm">$89</s></span></div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="UI/UX Design Masterclass with Figma" data-category="design" data-level="intermediate" data-cost="39" data-rating="4.8" data-students="2180" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-ui-ux-design.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="UI/UX Design Masterclass with Figma" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=design" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Design</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.8</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-ui-ux-design.html">UI/UX Design Masterclass with Figma</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>24h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>intermediate</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-nadia.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">Nadia Karim</span></a><span><span class="text-xl font-extrabold text-accent">$39</span> <s class="ms-1 text-sm">$79</s></span></div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="Digital Marketing Strategy 360" data-category="marketing" data-level="beginner" data-cost="0" data-rating="4.6" data-students="5120" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-digital-marketing.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="Digital Marketing Strategy 360" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=marketing" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Marketing</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.6</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-digital-marketing.html">Digital Marketing Strategy 360</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>9h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>beginner</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-david.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">David Okafor</span></a><span class="text-xl font-extrabold text-accent">Free</span></div>
+                    </div>
+                  </article>
+                </div>
+                <div class="swiper-slide h-auto!">
+                  <article data-course data-title="Photography and Visual Storytelling" data-category="photography" data-level="intermediate" data-cost="29" data-rating="4.8" data-students="940" class="rounded-2xl border border-white/5 bg-surface group flex h-full flex-col overflow-hidden transition hover:border-accent/50">
+                    <a href="course-photography.html" class="block overflow-hidden bg-surface-light"><img src="https://images.unsplash.com/photo-1484807352052-23338990c6c6?auto=format&amp;fit=crop&amp;w=800&amp;h=500&amp;q=80" alt="Photography and Visual Storytelling" width="800" height="500" loading="lazy" class="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-105"></a>
+                    <div class="flex flex-1 flex-col p-5">
+                      <div class="flex items-center justify-between gap-2">
+                        <a href="courses.html?category=photography" class="inline-flex items-center gap-1.5 rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent">Photography</a><span class="flex items-center gap-1 text-sm font-bold text-heading"><svg stroke="currentColor" fill="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 text-accent shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>4.8</span></div>
+                      <h3 class="mt-4 text-lg font-bold leading-snug text-heading">
+                        <a class="hover:text-accent" href="course-photography.html">Photography and Visual Storytelling</a></h3>
+                      <div class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-xs">
+                        <span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>12 lessons</span><span class="flex items-center gap-1.5"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>15h</span><span class="flex items-center gap-1.5 capitalize"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>intermediate</span></div>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-5">
+                        <a href="instructor-lina.html" class="flex min-w-0 items-center gap-2 text-sm hover:text-accent"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=80&amp;h=80&amp;q=80" alt="" class="size-8 rounded-full bg-surface-light object-cover"><span class="truncate">Lina Torres</span></a><span><span class="text-xl font-extrabold text-accent">$29</span> <s class="ms-1 text-sm">$59</s></span></div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex items-center justify-center gap-4">
+              <button type="button" data-prev class="grid size-11 place-items-center rounded-xl border border-white/15 text-heading transition hover:border-accent hover:text-accent disabled:cursor-default disabled:opacity-30" aria-label="Previous slide"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m15 18-6-6 6-6"></path></svg></button>
+              <div class="swiper-pagination static! w-auto! [&_.swiper-pagination-bullet]:mx-1"></div>
+              <button type="button" data-next class="grid size-11 place-items-center rounded-xl border border-white/15 text-heading transition hover:border-accent hover:text-accent disabled:cursor-default disabled:opacity-30" aria-label="Next slide"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button></div>
+          </div>
+        </div>
+      </section>
+      <div id="video-modal" class="hs-overlay pointer-events-none fixed start-0 top-0 z-80 hidden size-full overflow-y-auto overflow-x-hidden" role="dialog" tabindex="-1" aria-labelledby="video-title">
+        <div class="m-3 flex min-h-[calc(100%-1.5rem)] items-center opacity-0 transition-all duration-300 hs-overlay-open:opacity-100 sm:mx-auto sm:w-full sm:max-w-3xl">
+          <div class="rounded-2xl border border-white/5 bg-surface pointer-events-auto w-full overflow-hidden shadow-2xl">
+            <div class="flex items-center justify-between gap-3 p-4">
+              <h2 id="video-title" class="font-bold text-heading">Data Analytics: From Zero to Job Ready</h2>
+              <button type="button" class="rounded-lg p-2 text-heading hover:text-accent" aria-label="Close" data-hs-overlay="#video-modal"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+            <!-- Put your <video> or YouTube <iframe> here --> <img src="https://images.unsplash.com/photo-1758691736490-03d39c292d7a?auto=format&amp;fit=crop&amp;w=1280&amp;h=720&amp;q=80" alt="" class="aspect-video w-full object-cover">
+                <p class="p-4 text-sm">Preview video coming soon.</p>
+              </div>
+            </div>
+          </div>
+        </main>
+        <footer class="border-t border-white/5 bg-surface">
+          <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-5">
+            <div class="lg:col-span-2">
+              <a href="../index.html" class="flex items-center gap-2 text-xl font-extrabold text-heading"><span class="grid size-10 place-items-center rounded-xl bg-accent text-ink"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-6 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></span>Learnova</a>
+              <p class="mt-4 max-w-sm text-sm leading-6">Practical online courses taught by working professionals. Learn at your own pace and build work you are proud of.</p>
+              <form data-demo class="mt-6 max-w-sm">
+                <label for="newsletter" class="sr-only">Email address</label>
+                <div class="flex gap-2">
+                  <input id="newsletter" type="email" required placeholder="Your email" class="block w-full rounded-xl border border-white/10 bg-ink px-4 py-3 text-sm text-heading placeholder:text-body/60 focus:border-accent focus:outline-hidden focus:ring-1 focus:ring-accent"><button class="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-bold text-ink transition hover:bg-accent-dark focus:outline-hidden focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-ink">Subscribe</button></div>
+                <p data-form-note class="mt-2 hidden text-sm text-accent" role="status">Thanks! (Demo form: nothing was sent.)</p>
+              </form>
+              <div class="mt-6 flex gap-3">
+                <div class="hs-tooltip inline-block">
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="hs-tooltip-toggle grid size-10 place-items-center rounded-lg bg-surface-light text-heading hover:bg-accent hover:text-ink" aria-label="Facebook"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 320 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg><span class="hs-tooltip-content invisible absolute z-50 rounded-md bg-ink px-2 py-1 text-xs text-heading opacity-0 transition-opacity hs-tooltip-shown:visible hs-tooltip-shown:opacity-100" role="tooltip">Facebook</span></a></div>
+                <div class="hs-tooltip inline-block">
+                  <a href="https://x.com/" target="_blank" rel="noopener" class="hs-tooltip-toggle grid size-10 place-items-center rounded-lg bg-surface-light text-heading hover:bg-accent hover:text-ink" aria-label="X"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg><span class="hs-tooltip-content invisible absolute z-50 rounded-md bg-ink px-2 py-1 text-xs text-heading opacity-0 transition-opacity hs-tooltip-shown:visible hs-tooltip-shown:opacity-100" role="tooltip">X</span></a></div>
+                <div class="hs-tooltip inline-block">
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="hs-tooltip-toggle grid size-10 place-items-center rounded-lg bg-surface-light text-heading hover:bg-accent hover:text-ink" aria-label="LinkedIn"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg><span class="hs-tooltip-content invisible absolute z-50 rounded-md bg-ink px-2 py-1 text-xs text-heading opacity-0 transition-opacity hs-tooltip-shown:visible hs-tooltip-shown:opacity-100" role="tooltip">LinkedIn</span></a></div>
+                <div class="hs-tooltip inline-block">
+                  <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="hs-tooltip-toggle grid size-10 place-items-center rounded-lg bg-surface-light text-heading hover:bg-accent hover:text-ink" aria-label="YouTube"><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 576 512" class="size-4 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg><span class="hs-tooltip-content invisible absolute z-50 rounded-md bg-ink px-2 py-1 text-xs text-heading opacity-0 transition-opacity hs-tooltip-shown:visible hs-tooltip-shown:opacity-100" role="tooltip">YouTube</span></a></div>
+              </div>
+            </div>
+            <div>
+              <h2 class="text-sm font-bold text-heading">Explore</h2>
+              <ul class="mt-4 space-y-3 text-sm">
+                <li>
+                  <a class="hover:text-accent" href="courses.html">Courses</a></li>
+                <li>
+                  <a class="hover:text-accent" href="instructors.html">Instructors</a></li>
+                <li>
+                  <a class="hover:text-accent" href="events.html">Events</a></li>
+                <li>
+                  <a class="hover:text-accent" href="pricing.html">Pricing</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="text-sm font-bold text-heading">Company</h2>
+              <ul class="mt-4 space-y-3 text-sm">
+                <li>
+                  <a class="hover:text-accent" href="about.html">About</a></li>
+                <li>
+                  <a class="hover:text-accent" href="blog.html">Blog</a></li>
+                <li>
+                  <a class="hover:text-accent" href="contact.html">Contact</a></li>
+                <li>
+                  <a class="hover:text-accent" href="faq.html">FAQ</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="text-sm font-bold text-heading">Account</h2>
+              <ul class="mt-4 space-y-3 text-sm">
+                <li>
+                  <a class="hover:text-accent" href="login.html">Log in</a></li>
+                <li>
+                  <a class="hover:text-accent" href="register.html">Sign up</a></li>
+                <li>
+                  <a class="hover:text-accent" href="dashboard.html">Student Dashboard</a></li>
+                <li>
+                  <a class="hover:text-accent" href="cart.html">Cart</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-white/5">
+            <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between gap-3 py-6 text-xs">
+              <p>
+                &copy; <span data-year>2026</span> Learnova. All rights reserved.</p>
+              <p class="flex gap-5">
+                <a class="hover:text-accent" href="terms.html">Terms</a><a class="hover:text-accent" href="privacy.html">Privacy</a></p>
+            </div>
+          </div>
+        </footer>
+        <button id="back-to-top" type="button" class="fixed bottom-5 end-5 z-30 hidden rounded-xl bg-accent p-3 text-ink shadow-lg" aria-label="Back to top"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></button>
+        <script src="../assets/vendor/preline.js"></script>
+        <script src="../assets/vendor/swiper-bundle.min.js"></script>
+        <script src="../assets/js/main.js"></script>
+      </body>
+    </html>
