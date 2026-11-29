@@ -1,7 +1,7 @@
 # Learnova: education / LMS website
 
 Static HTML, Tailwind CSS v4, Preline UI, Swiper and Lucide icons (inline SVG).
-No HTML is loaded or built by JavaScript. Needs Node.js 20 or newer..
+No HTML is loaded or built by JavaScript. Needs Node.js 20 or newer.
 
 ## Run
     npm install      # installs, copies Preline and Swiper, builds the CSS
